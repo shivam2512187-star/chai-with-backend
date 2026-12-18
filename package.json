@@ -1,0 +1,17 @@
+{
+  "name": "chai-with-backend",
+  "version": "1.0.0",
+  "description": "chai with backend",
+  "keywords": [
+    "backend",
+    "javascript",
+    "chai"
+  ],
+  "license": "ISC",
+  "author": "shivam",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
